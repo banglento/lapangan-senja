@@ -1,0 +1,1 @@
+[{"name":"1-cover.jpg","phase":"play","query":"?shot=cover","waitMs":400},{"name":"2-goal.jpg","phase":"goal","query":"?shot=goal","waitMs":400},{"name":"3-end.jpg","phase":"fulltime","query":"?shot=end","waitMs":400},{"name":"4-title.jpg","phase":"title","query":"","waitMs":400}]
